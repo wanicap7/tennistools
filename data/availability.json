@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T20:41:56+09:00",
-  "updated_at_display": "2026/12/06 20:41",
-  "count": 13,
+  "updated_at": "2026-12-07T05:01:45+09:00",
+  "updated_at_display": "2026/12/07 05:01",
+  "count": 14,
   "available_count": 3,
-  "waiting_count": 10,
+  "waiting_count": 11,
   "errors": [],
   "slots": [
     {
@@ -31,6 +31,17 @@
     {
       "source": "yokohama",
       "facility": "三ツ沢公園",
+      "court": "テニスコート１",
+      "date": "2026-12-11",
+      "weekday": "金",
+      "time": "19:00～21:00",
+      "status": "waiting",
+      "condition": "条件B：平日夜",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "三ツ沢公園",
       "court": "テニスコート１６",
       "date": "2026-12-11",
       "weekday": "金",
@@ -52,13 +63,24 @@
     },
     {
       "source": "yokohama",
-      "facility": "新横浜公園",
-      "court": "テニスコート２",
+      "facility": "三ツ沢公園",
+      "court": "テニスコート３",
       "date": "2026-12-11",
       "weekday": "金",
       "time": "19:00～21:00",
       "status": "waiting",
       "condition": "条件B：平日夜",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "三ツ沢公園",
+      "court": "テニスコート１７",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "time": "17:00～19:00",
+      "status": "waiting",
+      "condition": "条件C：土日夕方～夜",
       "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
     },
     {
@@ -85,17 +107,6 @@
     },
     {
       "source": "yokohama",
-      "facility": "新横浜公園",
-      "court": "テニスコート３",
-      "date": "2026-12-12",
-      "weekday": "土",
-      "time": "19:00～21:00",
-      "status": "waiting",
-      "condition": "条件C：土日夕方～夜",
-      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
-    },
-    {
-      "source": "yokohama",
       "facility": "三ツ沢公園",
       "court": "テニスコート７",
       "date": "2026-12-13",
@@ -107,10 +118,10 @@
     },
     {
       "source": "yokohama",
-      "facility": "新横浜公園",
-      "court": "テニスコート２",
-      "date": "2026-12-16",
-      "weekday": "水",
+      "facility": "三ツ沢公園",
+      "court": "テニスコート１１",
+      "date": "2026-12-17",
+      "weekday": "木",
       "time": "19:00～21:00",
       "status": "waiting",
       "condition": "条件B：平日夜",
@@ -118,10 +129,10 @@
     },
     {
       "source": "yokohama",
-      "facility": "三ツ沢公園",
-      "court": "テニスコート１１",
-      "date": "2026-12-17",
-      "weekday": "木",
+      "facility": "入船公園",
+      "court": "テニスコート３",
+      "date": "2026-12-18",
+      "weekday": "金",
       "time": "19:00～21:00",
       "status": "waiting",
       "condition": "条件B：平日夜",
