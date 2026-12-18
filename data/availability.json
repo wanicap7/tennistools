@@ -1,33 +1,11 @@
 {
-  "updated_at": "2026-12-18T22:42:00+09:00",
-  "updated_at_display": "2026/12/18 22:42",
-  "count": 22,
-  "available_count": 11,
-  "waiting_count": 11,
+  "updated_at": "2026-12-19T03:41:34+09:00",
+  "updated_at_display": "2026/12/19 03:41",
+  "count": 21,
+  "available_count": 9,
+  "waiting_count": 12,
   "errors": [],
   "slots": [
-    {
-      "source": "yokohama",
-      "facility": "保土ケ谷スポーツセンター",
-      "court": "テニスコート１",
-      "date": "2026-12-20",
-      "weekday": "日",
-      "time": "7:30～9:00",
-      "status": "available",
-      "condition": "条件A：土日早朝（保土ケ谷）",
-      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
-    },
-    {
-      "source": "yokohama",
-      "facility": "保土ケ谷スポーツセンター",
-      "court": "テニスコート２",
-      "date": "2026-12-20",
-      "weekday": "日",
-      "time": "7:30～9:00",
-      "status": "available",
-      "condition": "条件A：土日早朝（保土ケ谷）",
-      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
-    },
     {
       "source": "yokohama",
       "facility": "三ツ沢公園",
@@ -98,6 +76,17 @@
       "source": "yokohama",
       "facility": "入船公園",
       "court": "テニスコート３",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "time": "19:00～21:00",
+      "status": "waiting",
+      "condition": "条件B：平日夜",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "入船公園",
+      "court": "テニスコート４",
       "date": "2026-12-24",
       "weekday": "木",
       "time": "19:00～21:00",
