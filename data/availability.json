@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T01:59:47+09:00",
-  "updated_at_display": "2026/12/21 01:59",
-  "count": 24,
+  "updated_at": "2026-12-21T05:29:33+09:00",
+  "updated_at_display": "2026/12/21 05:29",
+  "count": 25,
   "available_count": 9,
-  "waiting_count": 15,
+  "waiting_count": 16,
   "errors": [],
   "slots": [
     {
@@ -113,6 +113,17 @@
       "weekday": "土",
       "time": "17:00～19:00",
       "status": "available",
+      "condition": "条件C：土日夕方～夜",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "新杉田公園",
+      "court": "テニスコート１",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "time": "17:00～19:00",
+      "status": "waiting",
       "condition": "条件C：土日夕方～夜",
       "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
     },
