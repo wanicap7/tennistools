@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T09:16:43+09:00",
-  "updated_at_display": "2026/12/21 09:16",
-  "count": 14,
+  "updated_at": "2026-12-21T15:59:15+09:00",
+  "updated_at_display": "2026/12/21 15:59",
+  "count": 15,
   "available_count": 9,
-  "waiting_count": 5,
+  "waiting_count": 6,
   "errors": [],
   "slots": [
     {
@@ -120,6 +120,17 @@
       "source": "yokohama",
       "facility": "入船公園",
       "court": "テニスコート２",
+      "date": "2026-12-27",
+      "weekday": "日",
+      "time": "17:00～19:00",
+      "status": "waiting",
+      "condition": "条件C：土日夕方～夜",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "新横浜公園",
+      "court": "テニスコート９",
       "date": "2026-12-27",
       "weekday": "日",
       "time": "17:00～19:00",
