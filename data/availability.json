@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T11:18:31+09:00",
-  "updated_at_display": "2026/12/24 11:18",
-  "count": 10,
-  "available_count": 10,
+  "updated_at": "2026-12-24T18:57:07+09:00",
+  "updated_at_display": "2026/12/24 18:57",
+  "count": 8,
+  "available_count": 8,
   "waiting_count": 0,
   "errors": [],
   "slots": [
@@ -46,28 +46,6 @@
       "date": "2026-12-27",
       "weekday": "日",
       "time": "17:00～19:00",
-      "status": "available",
-      "condition": "条件C：土日夕方～夜",
-      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
-    },
-    {
-      "source": "yokohama",
-      "facility": "根岸テニスガーデン",
-      "court": "ハードコート６",
-      "date": "2026-12-27",
-      "weekday": "日",
-      "time": "17:00～19:00",
-      "status": "available",
-      "condition": "条件C：土日夕方～夜",
-      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
-    },
-    {
-      "source": "yokohama",
-      "facility": "新横浜公園",
-      "court": "テニスコート７",
-      "date": "2026-12-27",
-      "weekday": "日",
-      "time": "19:00～21:00",
       "status": "available",
       "condition": "条件C：土日夕方～夜",
       "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
