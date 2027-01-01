@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T18:27:47+09:00",
-  "updated_at_display": "2027/01/01 18:27",
-  "count": 4,
+  "updated_at": "2027-01-02T02:58:46+09:00",
+  "updated_at_display": "2027/01/02 02:58",
+  "count": 5,
   "available_count": 4,
-  "waiting_count": 0,
+  "waiting_count": 1,
   "errors": [],
   "slots": [
     {
@@ -14,6 +14,17 @@
       "weekday": "水",
       "time": "21:00～23:00",
       "status": "available",
+      "condition": "条件D：水木金深夜（保土ケ谷）",
+      "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
+    },
+    {
+      "source": "yokohama",
+      "facility": "保土ケ谷スポーツセンター",
+      "court": "テニスコート１",
+      "date": "2027-01-06",
+      "weekday": "水",
+      "time": "21:00～23:00",
+      "status": "waiting",
       "condition": "条件D：水木金深夜（保土ケ谷）",
       "booking_url": "https://www.shisetsu.city.yokohama.lg.jp/user/Home"
     },
